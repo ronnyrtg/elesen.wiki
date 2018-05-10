@@ -25,3 +25,6 @@
 13=Pending payment
 
 14=License Generated
+
+Please refer Process Flowchart below for change of status points
+https://www.dropbox.com/s/ltt9whfbtagjjga/System%20Flow%20Chart.pdf?dl=0
