@@ -10,8 +10,8 @@ http://software.sqlpower.ca/page/architect_download_os
 
 A PDF version of the schema is here:
 
-https://www.dropbox.com/s/42uxyq8rlqizfeg/Schema%20Map%20%283%29.pdf?dl=0
+https://www.dropbox.com/s/d1388n9kl4crq2d/Schema%20Map.pdf?dl=0
 
 An HTML table listing for table details here:
 
-https://www.dropbox.com/s/jkg8bwe2bksyn5t/Tables%20%283%29.html?dl=0
+https://www.dropbox.com/s/tl09p6w4v0l9jtk/Tables.html?dl=0
