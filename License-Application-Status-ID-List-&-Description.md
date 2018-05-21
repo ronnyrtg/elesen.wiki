@@ -1,8 +1,9 @@
 The Public user can apply for Premise License in two ways; submit a hard-copy form to the Desktop Officer or submit online directly to the Clerk.
+0=Cancelled (The public user,Desk Officer,Clerk,Supervisor,Director may cancel the application anytime during the application process upon request by the public user)
 
 1=draft created (This is when a Public user or any other user except Unit Route fills in the Premise Application form and clicks on the Save Draft button. A public user must fill-in all required fields and attach documents before they can click on submit button. A Desktop Officer is only required to fill-in the Full Name, MyKad number, select Business Codes and tick all check-boxes for Required Documents/Additional Documents before they can click submit button. Clicking on submit button changes the Status=2)
 
-2=submitted to clerk (A clerk receives the application form from the Desk Officer, they need to scan all hard-copy documents and upload attachments, they also fill-in the rest of the details from the hard-copy form. They make sure all documents are complete. When they click on save draft button, the status changes to Status=4.If everything is OK they will click on Submit button and the Status changes to either 5,7 or 8. If something is wrong or incomplete they will click on Pending button and put remark in the Comment section and status change to Status=3. 
+2=submitted to clerk (A clerk receives the application form from the Desk Officer, they need to scan all hard-copy documents and upload attachments, they also fill-in the rest of the details from the hard-copy form. They make sure all documents are complete. When they click on save draft button, the status changes to Status=4.If everything is OK they will click on Submit button and the Status changes to either Status=5 if Business Code has related Departments, or Status=15 if the application Mode=1. If something is wrong or incomplete they will click on Pending button and put remark in the Comment section and status change to Status=3. 
 
 3=Awaiting document or extra information from public (The public user will be notified by phone call or if they applied online, they can see comment from clerk. The public user will either send hardcopy documents to the Desk Officer or attach softcopy online. After clicking submit, the application status returns to Status=2)
 
@@ -16,7 +17,7 @@ The Public user can apply for Premise License in two ways; submit a hard-copy fo
 
 8=Director Endorse(The application will appear in Director/Supervisor list if the Business Code selected has Mode=4, after click Endorse button, the status changes to Status=10)
 
-9=Public User Appeal
+9=Public User Appeal (When the application status is Status=14, the public user can comment and attach documents. After clicking on 'Appeal' button, the status changes to Status=7,8 or 11 depending on the Mode)
 
 10=Decision by CEO (The application will appear in CEO list if the Business Code selected has Mode=4, If approved status changes to Status=13. If rejected, status changes to Status=14)
 
@@ -34,7 +35,7 @@ The Public user can apply for Premise License in two ways; submit a hard-copy fo
 
 17=License Generated (The Application will update the Reference number according to this format: 2018/T/00001 where 2018 is the current year,followed by License Code, then a running number. This application then appears on the Profile menu, grouped by its license type)
 
-18=Archived
+18=Expired (If the application has passed its valid date, the Status automatically changes to Status=18 or when a Supervisor/Director/CEO click on 'Revoke' button at any time during valid period)
 
-Please refer Process Flowchart below for change of status points
-https://www.dropbox.com/s/ltt9whfbtagjjga/System%20Flow%20Chart.pdf?dl=0
+Please refer Process Flowcharts below for change of status points
+https://www.dropbox.com/s/4zask4y3cs6nej9/Flow%20Chart%20for%20Programmers.zip?dl=0
