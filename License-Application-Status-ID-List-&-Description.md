@@ -1,4 +1,5 @@
 The Public user can apply for Premise License in two ways; submit a hard-copy form to the Desktop Officer or submit online directly to the Clerk.
+
 0=Cancelled (The public user,Desk Officer,Clerk,Supervisor,Director may cancel the application anytime during the application process upon request by the public user)
 
 1=draft created (This is when a Public user or any other user except Unit Route fills in the Premise Application form and clicks on the Save Draft button. A public user must fill-in all required fields and attach documents before they can click on submit button. A Desktop Officer is only required to fill-in the Full Name, MyKad number, select Business Codes and tick all check-boxes for Required Documents/Additional Documents before they can click submit button. Clicking on submit button changes the Status=2)
