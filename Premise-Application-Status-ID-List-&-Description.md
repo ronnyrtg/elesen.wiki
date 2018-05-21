@@ -1,34 +1,40 @@
 The Public user can apply for Premise License in two ways; submit a hard-copy form to the Desktop Officer or submit online directly to the Clerk.
 
-1=draft created (This is when a Public user or any other user except Unit Route fills in the Premise Application form and clicks on the Save Draft button. A public user must fill-in all required fields and attach documents before they can click on submit button. A Desktop Officer is only required to fill-in the Full Name, MyKad number, select Business Codes and tick all check-boxes for Required Documents/Additional Documents before they can click submit button.At this moment the application will have selected its designated flow in the system based from the selected Business Codes. It means that the Business Codes selected will determine whether it is an Express application, or whether it requires Unit Route approval and/or Meeting approval)
+1=draft created (This is when a Public user or any other user except Unit Route fills in the Premise Application form and clicks on the Save Draft button. A public user must fill-in all required fields and attach documents before they can click on submit button. A Desktop Officer is only required to fill-in the Full Name, MyKad number, select Business Codes and tick all check-boxes for Required Documents/Additional Documents before they can click submit button. Clicking on submit button changes the Status=2)
 
-2=submitted to clerk (If a clerk receives an application form from the Desktop Officer, they need to scan all hard-copy documents and upload attachments, they also fill-in the rest of the details from the hard-copy form. They make sure all documents are complete. If everything is OK they will click on submit button. If something is wrong or incomplete they will click on Reject button and put remark in the Comment section. From here, the application will be sent to Route Unit if any of the Business Codes selected are linked with other department, e.g. UKS or BPP. If the application is not linked with other department, the application will go to Supervisor list. If the application has a Business code selected for Express, the clerk can generate a Letter of Notification to the public user and it won't appear in any other role's list)
+2=submitted to clerk (A clerk receives the application form from the Desk Officer, they need to scan all hard-copy documents and upload attachments, they also fill-in the rest of the details from the hard-copy form. They make sure all documents are complete. When they click on save draft button, the status changes to Status=4.If everything is OK they will click on Submit button and the Status changes to either 5,7 or 8. If something is wrong or incomplete they will click on Pending button and put remark in the Comment section and status change to Status=3. 
 
-3=unit route (The application will appear in this user list if the Business Code selected is linked with the user's department. For example, if one of the Business Code selected is involved in food industry, the application will be sent to UKS[Health & Safety Unit] for approval. The Unit Route will comment and may ask for Additional documents.There will be two buttons, Require More Info and Approve. Clicking on Require More Info will send the application back to the clerk. Clicking on Approve will send the application to the Supervisor)
+3=Awaiting document or extra information from public (The public user will be notified by phone call or if they applied online, they can see comment from clerk. The public user will either send hardcopy documents to the Desk Officer or attach softcopy online. After clicking submit, the application status returns to Status=2)
 
-4=supervisor check (The supervisor will read all comments and will also add their own comments.Clicking on Approve button will send the application to the Director, clicking on Reject will send the application back to the clerk, another button here is the Cancel Application button, where the application will be archived and the status number will be 15)
+4=Processing by Clerk (When clerk updates any info or uploads any document about the application, the status changes to Status=4. When they click submit)
 
-5=director check (The business code selected for this application determines whether the application will go through meeting process or not. Clicking on Approve button will send the application to the CEO)
+5=Unit Route (The application will appear in this user list if the Business Code selected is linked with the Unit Route user's department. For example, if one of the Business Code selected is involved in food industry, the application will be sent to Unit Route UKS[Health & Safety Unit] for approval. The Unit Route will comment and may or may not attach documents.There will be two buttons, Require More Info and Approve. Clicking on Require More Info will send the application back to the clerk and status changes to Status=6. Clicking on Approve will change the status to Status=4)
 
-6=meeting (I will need to confirm the actions for this part)
+6=Unit Route requests more information(This application will appear in the clerk list and they will notify the public user by phone call.If they applied online, they can see comment from clerk.The public user will either send hardcopy documents to the Desk Officer or attach softcopy online. After clicking submit, the application status returns to Status=5)
 
-7=KIV at Meeting
+7=Arrange Meeting Committee(The application will appear in Director/Supervisor list if the Business Code selected has Mode=3.The director or supervisor will arrange a meeting with other panel members.)
 
-8=CEO check
+8=Director Endorse(The application will appear in Director/Supervisor list if the Business Code selected has Mode=4, after click Endorse button, the status changes to Status=10)
 
-9=KIV at CEO
+9=Public User Appeal
 
-10=Letter of notification (Approved)
+10=Decision by CEO (The application will appear in CEO list if the Business Code selected has Mode=4, If approved status changes to Status=13. If rejected, status changes to Status=14)
 
-11=Letter of notification (Rejected)
+11=Decision by Director (The application will appear in Director list if the Business Code selected has Mode=2, If approved status changes to Status=13. If rejected, status changes to Status=14)
 
-12=Letter of notification (Approved with Terms & Conditions)
+12=Decision by Meeting Committee (The Director/Supervisor will update applications with Status=7 and give comments.Updating the application changes this application to Status=12.Clicking on Approve button changes status to Status=13. Clicking on Reject button changes status to Status=14)
 
-13=Pending payment
+13=Letter of notification (Approved) - This Application appears at Clerk, they will print the letter generated by the system. After click 'Send to Desk Officer' button,the status change to Status=16
 
-14=License Generated
+14=Letter of notification (Failed) - same as above
 
-15=Archived
+15=Letter of notification (Approved with Terms & Conditions) - same as above
+
+16=Pending payment (The application will appear at the Desk Officer list.After the public user makes payment, they click on 'Paid' button and status changes to Status=17)
+
+17=License Generated (The Application will update the Reference number according to this format: 2018/T/00001 where 2018 is the current year,followed by License Code, then a running number. This application then appears on the Profile menu, grouped by its license type)
+
+18=Archived
 
 Please refer Process Flowchart below for change of status points
 https://www.dropbox.com/s/ltt9whfbtagjjga/System%20Flow%20Chart.pdf?dl=0
