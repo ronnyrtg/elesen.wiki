@@ -1,0 +1,1 @@
+Screenshot example [here](https://www.dropbox.com/s/4jasyojehpfj7bb/license%20%2892%29.png?dl=0)
