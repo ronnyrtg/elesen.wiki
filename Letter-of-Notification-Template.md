@@ -1,0 +1,1 @@
+Sample letter can be downloaded [here](https://www.dropbox.com/s/8syo5w7glnp6skg/LetterTemplate.jpg?dl=0)
