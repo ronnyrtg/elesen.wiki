@@ -2,7 +2,7 @@ in Server Explorer:
 
 User Name: C##LICENSING
 Password: C4n2jyqvckra
-Database Host Name: 129.154.73.23
+Database Host Name: 129.154.79.9
 Port Number: 1521
 Database Service Name: ORCL.602999911.oraclecloud.internal
 
