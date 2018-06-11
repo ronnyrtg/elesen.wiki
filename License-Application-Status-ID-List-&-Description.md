@@ -41,4 +41,4 @@ The Public user can apply for Premise License in two ways; submit a hard-copy fo
 Please refer Process Flowcharts below for change of status points
 https://www.dropbox.com/s/4zask4y3cs6nej9/Flow%20Chart%20for%20Programmers.zip?dl=0
 
-* There maybe a possible scenario where the public user may select many Business Codes that may have conflicting Modes. In this case the selection of Business Codes depend on the first Business Code selected. The next Business code must have the same Mode to be in the same application.
+* There maybe a possible scenario where the public user may select many Business Codes that may have conflicting Modes. In this case the application will go to Normal mode.
