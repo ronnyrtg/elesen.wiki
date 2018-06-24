@@ -1,6 +1,6 @@
 Welcome to the elesen wiki!
 
-Below is the latest flow chart for each Mode: Express,Director,Meeting,CEO
+Below is the latest flow chart for each Mode: Express
 
 [Flow Chart for Express Mode](https://www.dropbox.com/s/teqjocwxegskbwk/System%20Flow%20Chart%20-%20Mode%201%20-%20Express.pdf?dl=0)
 
